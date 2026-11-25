@@ -7,7 +7,7 @@
 
 [![Website](https://img.shields.io/badge/aixis.fr-0f172a?style=for-the-badge&logo=safari&logoColor=white)](https://www.aixis.fr)
 [![X](https://img.shields.io/badge/@aixis__studio-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/aixis_studio)
-[![Snitch](https://img.shields.io/github/stars/aixisstudio/Snitch?style=for-the-badge&logo=github&label=Snitch&cacheSeconds=3600&color=0f172a)](https://github.com/aixisstudio/Snitch)
+[![Wiretap](https://img.shields.io/github/stars/aixisstudio/Wiretap?style=for-the-badge&logo=github&label=Wiretap&cacheSeconds=3600&color=0f172a)](https://github.com/aixisstudio/Wiretap)
 [![Stars](https://img.shields.io/github/stars/aixisstudio?style=for-the-badge&logo=sparkles&logoColor=gold&label=%E2%AD%90%20Total%20stars&color=8b5cf6&labelColor=0f172a&cacheSeconds=300)](https://github.com/aixisstudio?tab=repositories)
 
 **[English](#-english) · [Français](#-français)**
@@ -58,19 +58,19 @@ something worth sharing, we open-source it.
 
 <table>
   <tr>
-    <td width="110" align="center"><img src="https://raw.githubusercontent.com/aixisstudio/Snitch/main/icon.png" width="88" alt="Snitch"/></td>
+    <td width="110" align="center"><img src="https://raw.githubusercontent.com/aixisstudio/Wiretap/main/icon.png" width="88" alt="Wiretap"/></td>
     <td>
-      <b><a href="https://github.com/aixisstudio/Snitch">Snitch</a></b> — real-time network traffic visualizer.<br/>
+      <b><a href="https://github.com/aixisstudio/Wiretap">Wiretap</a></b> — real-time network traffic visualizer.<br/>
       See every connection leaving your machine, live on a globe. Local-first, no cloud, no telemetry.<br/>
-      <a href="https://github.com/aixisstudio/Snitch/releases"><b>Download</b></a> ·
-      <a href="https://aixisstudio.github.io/Snitch/">Website</a> ·
-      <a href="https://github.com/aixisstudio/Snitch/wiki">Wiki</a> ·
-      <a href="https://github.com/aixisstudio/Snitch/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22">Good first issues</a>
+      <a href="https://github.com/aixisstudio/Wiretap/releases"><b>Download</b></a> ·
+      <a href="https://aixisstudio.github.io/Wiretap/">Website</a> ·
+      <a href="https://github.com/aixisstudio/Wiretap/wiki">Wiki</a> ·
+      <a href="https://github.com/aixisstudio/Wiretap/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22">Good first issues</a>
     </td>
   </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/aixisstudio/Snitch/main/docs/assets/demo.gif" width="100%" alt="Snitch demo"/>
+<img src="https://raw.githubusercontent.com/aixisstudio/Wiretap/main/docs/assets/demo.gif" width="100%" alt="Wiretap demo"/>
 
 ### 📚 Open-source resources
 
@@ -130,14 +130,14 @@ construisons quelque chose qui mérite d'être partagé, nous l'open-sourçons.
 
 ### 🚀 Projet open source à la une
 
-**[Snitch](https://github.com/aixisstudio/Snitch)** — visualiseur de trafic
+**[Wiretap](https://github.com/aixisstudio/Wiretap)** — visualiseur de trafic
 réseau en temps réel. Voyez chaque connexion qui quitte votre machine, en
 direct sur un globe. Local-first, sans cloud, sans télémétrie.
 
-[Télécharger](https://github.com/aixisstudio/Snitch/releases) ·
-[Site](https://aixisstudio.github.io/Snitch/) ·
-[Wiki](https://github.com/aixisstudio/Snitch/wiki) ·
-[Contribuer](https://github.com/aixisstudio/Snitch/blob/main/CONTRIBUTING.md)
+[Télécharger](https://github.com/aixisstudio/Wiretap/releases) ·
+[Site](https://aixisstudio.github.io/Wiretap/) ·
+[Wiki](https://github.com/aixisstudio/Wiretap/wiki) ·
+[Contribuer](https://github.com/aixisstudio/Wiretap/blob/main/CONTRIBUTING.md)
 
 ### 📚 Ressources open source
 
