@@ -1,0 +1,47 @@
+name: Update profile data
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch latest Wiretap release and update README
+        run: |
+          python3 - <<'PYEOF'
+          import json, re, urllib.request
+
+          req = urllib.request.Request(
+              "https://api.github.com/repos/aixisstudio/Wiretap/releases/latest",
+              headers={"Accept": "application/vnd.github+json", "User-Agent": "profile-updater"})
+          rel = json.load(urllib.request.urlopen(req))
+          tag = rel["tag_name"]
+          body = (rel.get("body") or "").strip()
+          first_lines = [l.strip() for l in body.splitlines() if l.strip() and not l.startswith("#")][:2]
+          summary = " ".join(first_lines)[:220] if first_lines else "Latest Wiretap release."
+          summary = summary.replace("|", "\\|")
+
+          block = f"<!-- LATEST-RELEASE:START -->\n> **Latest:** Wiretap {tag} - {summary}\n<!-- LATEST-RELEASE:END -->"
+
+          with open("README.md") as f:
+              content = f.read()
+          new = re.sub(
+              r"<!-- LATEST-RELEASE:START -->.*?<!-- LATEST-RELEASE:END -->",
+              block, content, flags=re.S)
+          with open("README.md", "w") as f:
+              f.write(new)
+          print("updated to", tag)
+          PYEOF
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --staged --quiet || git commit -m "chore: refresh latest release block [skip ci]"
+          git push
