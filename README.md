@@ -11,7 +11,7 @@
 </div>
 
 <!-- LATEST-RELEASE:START -->
-> **Latest:** Wiretap v1.9.0 - presence-correlated exfiltration detection, tamper-evident forensic chain, kill-chain autoresponse.
+> **Latest:** Wiretap v1.9.0 - Pick the file for your system, then follow the two-line install steps below. \| Your system \| Download \| Install \|
 <!-- LATEST-RELEASE:END -->
 
 ## The one question your firewall never asks
