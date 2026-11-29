@@ -11,7 +11,7 @@
 </div>
 
 <!-- LATEST-RELEASE:START -->
-> **Latest:** Wiretap v1.9.0 - Pick the file for your system, then follow the two-line install steps below. \| Your system \| Download \| Install \|
+> **Latest release:** [Wiretap v1.9.0](https://github.com/aixisstudio/Wiretap/releases/tag/v1.9.0) - published 2026-11-25. Presence-correlated exfiltration detection, tamper-evident forensics, local-first.
 <!-- LATEST-RELEASE:END -->
 
 ## The one question your firewall never asks
