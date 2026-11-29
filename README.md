@@ -41,6 +41,7 @@ Everything we publish is free and open. Pick your intent:
 
 | I want to... | Start here |
 |---|---|
+| **Secure my AI agents** | [ai-agent-security](https://github.com/aixisstudio/ai-agent-security) · [prompt-injection-playground](https://github.com/aixisstudio/prompt-injection-playground) |
 | **Secure my machine and see what it leaks** | [Wiretap](https://github.com/aixisstudio/Wiretap) - then harden with the [free security stack](https://github.com/aixisstudio/free-security-tools) |
 | **Copy-paste working artifacts** (rules, skills, prompts, badges) | [ai-coding-rules](https://github.com/aixisstudio/ai-coding-rules) · [claude-skills](https://github.com/aixisstudio/claude-skills) · [system-prompts](https://github.com/aixisstudio/system-prompts) · [readme-badges](https://github.com/aixisstudio/readme-badges) |
 | **Learn a field with a real roadmap** | [machine-learning-roadmap](https://github.com/aixisstudio/machine-learning-roadmap) · [dev-resources](https://github.com/aixisstudio/dev-resources) · [prompt-engineering-guide](https://github.com/aixisstudio/prompt-engineering-guide) |
@@ -64,7 +65,7 @@ Most awesome-lists are link graveyards. Ours are built to be **used**:
 ## The full ecosystem
 
 <details>
-<summary><b>🛡️ Security (6)</b></summary>
+<summary><b>🛡️ Security and agent safety (8)</b></summary>
 
 - [Wiretap](https://github.com/aixisstudio/Wiretap) - the flagship firewall
 - [awesome-network-security](https://github.com/aixisstudio/awesome-network-security) - tools compared, with what they actually see
@@ -72,23 +73,25 @@ Most awesome-lists are link graveyards. Ours are built to be **used**:
 - [osint-tools-list](https://github.com/aixisstudio/osint-tools-list) - investigation workflows
 - [network-tools-list](https://github.com/aixisstudio/network-tools-list) - diagnostics with real command lines
 - [security-interview-questions](https://github.com/aixisstudio/security-interview-questions) - Q&A with model answers
+- [ai-agent-security](https://github.com/aixisstudio/ai-agent-security) - threat model and tested policy gate for LLM agents
+- [prompt-injection-playground](https://github.com/aixisstudio/prompt-injection-playground) - measured proof that filters alone fail
 </details>
 
 <details>
-<summary><b>🤖 AI & LLM engineering (19)</b></summary>
+<summary><b>🤖 AI & LLM engineering (15)</b></summary>
 
 - [awesome-ai-tools](https://github.com/aixisstudio/awesome-ai-tools) · [free-ai-tools](https://github.com/aixisstudio/free-ai-tools) · [ai-coding-tools](https://github.com/aixisstudio/ai-coding-tools) - tools with honest pricing
 - [system-prompts](https://github.com/aixisstudio/system-prompts) · [ai-coding-rules](https://github.com/aixisstudio/ai-coding-rules) · [claude-skills](https://github.com/aixisstudio/claude-skills) · [awesome-mcp-servers](https://github.com/aixisstudio/awesome-mcp-servers) - copy-paste configs for AI agents
 - [awesome-ai-agents](https://github.com/aixisstudio/awesome-ai-agents) · [rag-resources](https://github.com/aixisstudio/rag-resources) · [awesome-local-llm](https://github.com/aixisstudio/awesome-local-llm) · [open-source-ai-models](https://github.com/aixisstudio/open-source-ai-models) - build with LLMs
-- [llm-api-examples](https://github.com/aixisstudio/llm-api-examples) · [llm-app-gallery](https://github.com/aixisstudio/llm-app-gallery) · [awesome-ai-benchmarks](https://github.com/aixisstudio/awesome-ai-benchmarks) - code and evaluation literacy
-- [ai-automation-tools](https://github.com/aixisstudio/ai-automation-tools) · [ai-for-developers](https://github.com/aixisstudio/ai-for-developers) · [ai-video-tools](https://github.com/aixisstudio/ai-video-tools) · [ai-audio-tools](https://github.com/aixisstudio/ai-audio-tools) · [ai-business-ideas](https://github.com/aixisstudio/ai-business-ideas)
+- [llm-api-examples](https://github.com/aixisstudio/llm-api-examples) · [llm-app-gallery](https://github.com/aixisstudio/llm-app-gallery) - code and evaluation literacy
+- [ai-automation-tools](https://github.com/aixisstudio/ai-automation-tools) - automation recipes with honest pricing
 </details>
 
 <details>
 <summary><b>📖 Learning & community (12)</b></summary>
 
 - [machine-learning-roadmap](https://github.com/aixisstudio/machine-learning-roadmap) · [ml-interview-questions](https://github.com/aixisstudio/ml-interview-questions) - structured learning
-- [dev-resources](https://github.com/aixisstudio/dev-resources) · [coding-cheatsheets](https://github.com/aixisstudio/linux-commands) · [linux-commands](https://github.com/aixisstudio/linux-commands) - references that respect your time
+- [dev-resources](https://github.com/aixisstudio/dev-resources) · [coding-cheatsheets](https://github.com/aixisstudio/coding-cheatsheets) · [linux-commands](https://github.com/aixisstudio/linux-commands) - references that respect your time
 - [prompt-engineering-guide](https://github.com/aixisstudio/prompt-engineering-guide) · [ai-prompts-hub](https://github.com/aixisstudio/ai-prompts-hub) · [ai-image-prompts](https://github.com/aixisstudio/ai-image-prompts) - prompt craft
 - [first-pull-request](https://github.com/aixisstudio/first-pull-request) · [add-your-name](https://github.com/aixisstudio/add-your-name) · [open-source-guide](https://github.com/aixisstudio/open-source-guide) · [hacktoberfest-friendly](https://github.com/aixisstudio/hacktoberfest-friendly) · [github-chess](https://github.com/aixisstudio/github-chess) - community sandboxes
 </details>
