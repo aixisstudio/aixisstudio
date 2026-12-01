@@ -11,7 +11,7 @@
 </div>
 
 <!-- LATEST-RELEASE:START -->
-> **Latest release:** [Wiretap v1.9.0](https://github.com/aixisstudio/Wiretap/releases/tag/v1.9.0) - published 2026-11-25. Presence-correlated exfiltration detection, tamper-evident forensics, local-first.
+> **Latest release:** [Wiretap v1.10.0](https://github.com/aixisstudio/Wiretap/releases/tag/v1.10.0) - published 2026-12-01. Presence-correlated exfiltration detection, tamper-evident forensics, local-first.
 <!-- LATEST-RELEASE:END -->
 
 ## The one question your firewall never asks
