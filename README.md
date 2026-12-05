@@ -218,14 +218,7 @@
   - Separates Shorts from long-form baselines, exposes score decomposition and generates exportable Markdown research briefs.
   - Works in demo mode without a key and supports eight interface languages.
 
-### 🤖 [AI Agent Security](https://github.com/aixisstudio/ai-agent-security) · [Prompt Injection Playground](https://github.com/aixisstudio/prompt-injection-playground)
-*Defensive labs and tested boundaries for LLM agents that read untrusted content and call tools.*
-- **Repositories**: [ai-agent-security](https://github.com/aixisstudio/ai-agent-security) | [prompt-injection-playground](https://github.com/aixisstudio/prompt-injection-playground)
-- **Tech Stack**: Python, OWASP LLM threat modeling, MCP security, policy enforcement, adversarial test corpora.
-- **Impact**:
-  - Provides a dependency-free policy gate that puts deterministic code between model output and every tool call.
-  - Measures why prompt-injection filters overfit, with tuned corpus detection contrasted against held-out attack performance.
-  - Turns agent security into practical artifacts: checklists, testable code, egress guidance and measured evidence.
+<img src="assets/outlyr-demo.gif" width="100%" alt="Outlyr demo"/>
 
 <p align="center">
   <img src="assets/divider.svg" width="100%" alt="Section Divider" />
@@ -330,7 +323,7 @@ Artifacts, not link graveyards: rules, skills, prompts, roadmaps, security labs 
 
 | Channel | Best use |
 |:---:|---|
-| **GitHub stars** | Star [Wiretap](https://github.com/aixisstudio/Wiretap) and the resources you use. It helps others find them. |
+| **GitHub stars** | [star the repo](https://github.com/aixisstudio/Wiretap) and the resources you use. It helps others find them. |
 | **Client work** | Web apps, SaaS platforms, AI agents and privacy-first product engineering through [aixis.fr](https://www.aixis.fr). |
 | **Open source** | Issues, pull requests, corrections, translations and new artifacts across the ecosystem. |
 | **Community** | Share the resources with builders who need practical, local-first and privacy-respecting software. |
@@ -344,7 +337,6 @@ Artifacts, not link graveyards: rules, skills, prompts, roadmaps, security labs 
 
 - 🌐 **Website**: [www.aixis.fr](https://www.aixis.fr)
 - 🐙 **GitHub**: [@aixisstudio](https://github.com/aixisstudio)
-- 𝕏 **X**: [@aixis_studio](https://x.com/aixis_studio)
 - 🛡️ **Flagship**: [Wiretap](https://github.com/aixisstudio/Wiretap)
 - 📈 **Product**: [Outlyr](https://outlyr-three.vercel.app)
 
