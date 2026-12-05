@@ -218,7 +218,7 @@
   - Separates Shorts from long-form baselines, exposes score decomposition and generates exportable Markdown research briefs.
   - Works in demo mode without a key and supports eight interface languages.
 
-<img src="assets/outlyr-demo.gif" width="100%" alt="Outlyr demo"/>
+<img src="assets/outlyr-demo-v2.gif" width="100%" alt="Outlyr demo"/>
 
 <p align="center">
   <img src="assets/divider.svg" width="100%" alt="Section Divider" />
