@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- ==================== ANIMATED WAVING HEADER ==================== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a59d9a,50:daab7e,100:cfb494&height=220&section=header&text=aiXis%20Studio&fontSize=42&fontAlignY=35&animation=fadeIn&desc=Software%20Studio%20%E2%80%A2%20Web%20Apps%2C%20SaaS%20%26%20AI%20Agents%20%E2%80%A2%20Creators%20of%20Wiretap&descSize=17&descAlignY=62&fontColor=ffffff" width="100%" alt="aiXis Studio Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a59d9a,50:daab7e,100:cfb494&height=220&section=header&text=aiXis%20Studio&fontSize=42&fontAlignY=35&animation=fadeIn&desc=Software%20Studio%20%E2%80%A2%20Web%20Apps%2C%20SaaS%20and%20AI%20Agents%20%E2%80%A2%20Creators%20of%20Wiretap&descSize=17&descAlignY=62&fontColor=ffffff" width="100%" alt="aiXis Studio Header" />
 
 <br/>
 
@@ -146,7 +146,7 @@
     </td>
     <td align="center" width="105">
       <a href="https://git-scm.com/">
-        <img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/git.svg" width="48" height="48" alt="Git" />
+        <img src="assets/icons/git.svg" width="48" height="48" alt="Git" />
       </a>
       <br/><b>Git</b>
     </td>
