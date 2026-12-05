@@ -22,7 +22,7 @@ jobs:
           rel = json.load(urllib.request.urlopen(req))
           tag, url, date = rel["tag_name"], rel["html_url"], rel["published_at"][:10]
           block = ("<!-- LATEST-RELEASE:START -->\n"
-                   f"> **Latest release:** [Wiretap {tag}]({url}) - published {date}. "
+                   f"> **Latest release:** [Wiretap {tag}]({url}) · published {date}. "
                    "Presence-correlated exfiltration detection, tamper-evident forensics, local-first.\n"
                    "<!-- LATEST-RELEASE:END -->")
           content = open("README.md").read()

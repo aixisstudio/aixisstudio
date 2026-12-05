@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="850" viewBox="0 0 1280 850">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffaf2"/>
+      <stop offset="1" stop-color="#f4dfbd"/>
+    </linearGradient>
+    <linearGradient id="goldLight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9e5246"/>
+      <stop offset="0.55" stop-color="#da8a4d"/>
+      <stop offset="1" stop-color="#dfb35f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="850" fill="url(#paper)"/>
+  <g opacity="0.34" transform="translate(180 180) skewY(-8)" fill="url(#goldLight)">
+    <rect x="0" y="0" width="34" height="34" rx="5"/><rect x="48" y="0" width="34" height="34" rx="5"/><rect x="96" y="0" width="34" height="34" rx="5"/><rect x="144" y="0" width="34" height="34" rx="5"/><rect x="192" y="0" width="34" height="34" rx="5"/><rect x="240" y="0" width="34" height="34" rx="5"/><rect x="288" y="0" width="34" height="34" rx="5"/><rect x="336" y="0" width="34" height="34" rx="5"/><rect x="384" y="0" width="34" height="34" rx="5"/><rect x="432" y="0" width="34" height="34" rx="5"/><rect x="480" y="0" width="34" height="34" rx="5"/><rect x="528" y="0" width="34" height="34" rx="5"/><rect x="576" y="0" width="34" height="34" rx="5"/><rect x="624" y="0" width="34" height="34" rx="5"/><rect x="672" y="0" width="34" height="34" rx="5"/><rect x="720" y="0" width="34" height="34" rx="5"/>
+    <rect x="0" y="48" width="34" height="34" rx="5"/><rect x="48" y="48" width="34" height="34" rx="5"/><rect x="96" y="48" width="34" height="34" rx="5"/><rect x="144" y="48" width="34" height="34" rx="5"/><rect x="192" y="48" width="34" height="34" rx="5"/><rect x="240" y="48" width="34" height="34" rx="5"/><rect x="288" y="48" width="34" height="34" rx="5"/><rect x="336" y="48" width="34" height="34" rx="5"/><rect x="384" y="48" width="34" height="34" rx="5"/><rect x="432" y="48" width="34" height="34" rx="5"/><rect x="480" y="48" width="34" height="34" rx="5"/><rect x="528" y="48" width="34" height="34" rx="5"/><rect x="576" y="48" width="34" height="34" rx="5"/><rect x="624" y="48" width="34" height="34" rx="5"/><rect x="672" y="48" width="34" height="34" rx="5"/><rect x="720" y="48" width="34" height="34" rx="5"/>
+    <rect x="0" y="96" width="34" height="34" rx="5"/><rect x="48" y="96" width="34" height="34" rx="5"/><rect x="96" y="96" width="34" height="34" rx="5"/><rect x="144" y="96" width="34" height="34" rx="5"/><rect x="192" y="96" width="34" height="34" rx="5"/><rect x="240" y="96" width="34" height="34" rx="5"/><rect x="288" y="96" width="34" height="34" rx="5"/><rect x="336" y="96" width="34" height="34" rx="5"/><rect x="384" y="96" width="34" height="34" rx="5"/><rect x="432" y="96" width="34" height="34" rx="5"/><rect x="480" y="96" width="34" height="34" rx="5"/><rect x="528" y="96" width="34" height="34" rx="5"/><rect x="576" y="96" width="34" height="34" rx="5"/><rect x="624" y="96" width="34" height="34" rx="5"/><rect x="672" y="96" width="34" height="34" rx="5"/><rect x="720" y="96" width="34" height="34" rx="5"/>
+  </g>
+  <text x="640" y="430" text-anchor="middle" fill="#7b3e35" font-family="Ubuntu, Helvetica, Arial, sans-serif" font-size="42" font-weight="700">3D contribution graph</text>
+  <text x="640" y="482" text-anchor="middle" fill="#9e6b42" font-family="Ubuntu, Helvetica, Arial, sans-serif" font-size="22">Generated automatically by GitHub Actions</text>
+</svg>

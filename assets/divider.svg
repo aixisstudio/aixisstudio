@@ -1,0 +1,56 @@
+<svg width="850" height="30" viewBox="0 0 850 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="track" x1="0" y1="0" x2="850" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9e5246" stop-opacity="0"/>
+      <stop offset="0.16" stop-color="#9e5246" stop-opacity="0.6"/>
+      <stop offset="0.38" stop-color="#daab7e" stop-opacity="0.95"/>
+      <stop offset="0.5" stop-color="#ffe4c4" stop-opacity="1"/>
+      <stop offset="0.62" stop-color="#daab7e" stop-opacity="0.95"/>
+      <stop offset="0.84" stop-color="#9e5246" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#9e5246" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#daab7e" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#daab7e" stop-opacity="0.5"/>
+      <stop offset="0.78" stop-color="#ffe4c4" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beamLeft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.22" stop-color="#ffe4c4" stop-opacity="0.95"/>
+      <stop offset="0.55" stop-color="#daab7e" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#daab7e" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="0.35" stop-color="#ffe4c4" stop-opacity="0.85"/>
+      <stop offset="0.75" stop-color="#daab7e" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#daab7e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="30" y="13" width="790" height="4" rx="2" fill="url(#track)" opacity="0.38"/>
+  <rect x="30" y="14" width="790" height="2" rx="1" fill="url(#track)"/>
+
+  <g>
+    <rect x="410" y="12" width="100" height="6" rx="3" fill="url(#beam)">
+      <animate attributeName="x" values="410;760" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0.85;0;0" keyTimes="0;0.14;0.72;0.93;1" dur="3s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="340" y="12" width="100" height="6" rx="3" fill="url(#beamLeft)">
+      <animate attributeName="x" values="340;-10" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0.85;0;0" keyTimes="0;0.14;0.72;0.93;1" dur="3s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <circle cx="425" cy="15" r="10" fill="url(#halo)">
+    <animate attributeName="r" values="8;14;9;8" keyTimes="0;0.2;0.62;1" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.45;1;0.55;0.45" keyTimes="0;0.2;0.62;1" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <rect x="421" y="11" width="8" height="8" rx="1.5" transform="rotate(45 425 15)" fill="#ffe4c4" stroke="#9e5246" stroke-width="1.5"/>
+  <circle cx="425" cy="15" r="1.8" fill="#24141e"/>
+  <circle cx="388" cy="15" r="2.4" fill="#daab7e" opacity="0.9"/>
+  <circle cx="462" cy="15" r="2.4" fill="#daab7e" opacity="0.9"/>
+  <circle cx="358" cy="15" r="1.7" fill="#9e5246" opacity="0.8"/>
+  <circle cx="492" cy="15" r="1.7" fill="#9e5246" opacity="0.8"/>
+</svg>
