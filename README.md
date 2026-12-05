@@ -7,7 +7,6 @@
 
 <!-- ==================== QUICK BADGES ==================== -->
 <a href="https://www.aixis.fr"><img src="https://img.shields.io/badge/Website-aixis.fr-0f172a?style=for-the-badge&logo=safari&logoColor=white" alt="Website" /></a>
-<a href="https://x.com/aixis_studio"><img src="https://img.shields.io/badge/X-@aixis__studio-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 <a href="https://github.com/aixisstudio/Wiretap"><img src="https://img.shields.io/github/stars/aixisstudio/Wiretap?style=for-the-badge&logo=github&label=Wiretap&cacheSeconds=3600&color=0f172a" alt="Wiretap stars" /></a>
 <a href="#-contact--connect"><img src="https://img.shields.io/badge/Status-Open%20for%20Selective%20Projects-2ea44f?style=for-the-badge" alt="Status" /></a>
 
