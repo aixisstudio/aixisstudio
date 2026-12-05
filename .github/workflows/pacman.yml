@@ -8,6 +8,10 @@ on:
     branches:
       - main
 
+concurrency:
+  group: contribution-animation-main
+  cancel-in-progress: true
+
 jobs:
   generate:
     runs-on: ubuntu-latest
