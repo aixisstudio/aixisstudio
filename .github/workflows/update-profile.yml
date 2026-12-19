@@ -13,23 +13,35 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Refresh latest Wiretap release block
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 - <<'PYEOF'
-          import json, re, urllib.request
+          import json, os, re, urllib.request, urllib.error
+          headers = {
+              "Accept": "application/vnd.github+json",
+              "User-Agent": "profile-updater"
+          }
+          token = os.environ.get("GITHUB_TOKEN")
+          if token:
+              headers["Authorization"] = f"Bearer {token}"
           req = urllib.request.Request(
               "https://api.github.com/repos/aixisstudio/Wiretap/releases/latest",
-              headers={"Accept": "application/vnd.github+json", "User-Agent": "profile-updater"})
-          rel = json.load(urllib.request.urlopen(req))
-          tag, url, date = rel["tag_name"], rel["html_url"], rel["published_at"][:10]
-          block = ("<!-- LATEST-RELEASE:START -->\n"
-                   f"> **Latest release:** [Wiretap {tag}]({url}) · published {date}. "
-                   "Presence-correlated exfiltration detection, tamper-evident forensics, local-first.\n"
-                   "<!-- LATEST-RELEASE:END -->")
-          content = open("README.md").read()
-          new = re.sub(r"<!-- LATEST-RELEASE:START -->.*?<!-- LATEST-RELEASE:END -->",
-                       lambda m: block, content, flags=re.S)
-          open("README.md", "w").write(new)
-          print("updated to", tag)
+              headers=headers)
+          try:
+              rel = json.load(urllib.request.urlopen(req, timeout=15))
+              tag, url, date = rel["tag_name"], rel["html_url"], rel["published_at"][:10]
+              block = ("<!-- LATEST-RELEASE:START -->\n"
+                       f"> **Latest release:** [Wiretap {tag}]({url}) · published {date}. "
+                       "Presence-correlated exfiltration detection, tamper-evident forensics, local-first.\n"
+                       "<!-- LATEST-RELEASE:END -->")
+              content = open("README.md").read()
+              new = re.sub(r"<!-- LATEST-RELEASE:START -->.*?<!-- LATEST-RELEASE:END -->",
+                           lambda m: block, content, flags=re.S)
+              open("README.md", "w").write(new)
+              print("updated to", tag)
+          except Exception as exc:
+              print(f"warning: could not refresh release block ({exc}), keeping existing content")
           PYEOF
       - name: Commit if changed
         run: |
