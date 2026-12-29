@@ -202,7 +202,7 @@
   - Local-first, zero telemetry, AGPL-3.0, built for macOS, Windows and Ubuntu.
 
 <!-- LATEST-RELEASE:START -->
-> **Latest release:** [Wiretap v1.10.1](https://github.com/aixisstudio/Wiretap/releases/tag/v1.10.1) · published 2026-12-08. Presence-correlated exfiltration detection, tamper-evident forensics, local-first.
+> **Latest release:** [Wiretap v1.10.2](https://github.com/aixisstudio/Wiretap/releases/tag/v1.10.2) · published 2026-12-29. Presence-correlated exfiltration detection, tamper-evident forensics, local-first.
 <!-- LATEST-RELEASE:END -->
 
 <img src="https://raw.githubusercontent.com/aixisstudio/Wiretap/main/docs/assets/demo.gif" width="100%" alt="Wiretap demo"/>
